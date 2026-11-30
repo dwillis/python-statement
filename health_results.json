@@ -1,14 +1,14 @@
 {
-  "timestamp": "2026-11-23T20:59:50.029961",
+  "timestamp": "2026-11-30T22:10:38.290618",
   "mode": "quick",
   "collection": "members",
   "summary": {
     "total": 46,
-    "ok": 43,
-    "empty": 1,
-    "no_dates": 2,
+    "ok": 38,
+    "empty": 7,
+    "no_dates": 1,
     "errors": 0,
-    "success_rate": 93.5
+    "success_rate": 82.6
   },
   "results": [
     {
@@ -17,7 +17,7 @@
       "count": 20,
       "has_dates": true,
       "latest_date": "2026-11-20",
-      "duration_ms": 642,
+      "duration_ms": 651,
       "error": null
     },
     {
@@ -26,16 +26,16 @@
       "count": 10,
       "has_dates": true,
       "latest_date": "2026-11-10",
-      "duration_ms": 791,
+      "duration_ms": 1292,
       "error": null
     },
     {
       "name": "baldwin",
-      "status": "ok",
-      "count": 20,
-      "has_dates": true,
-      "latest_date": "2026-11-19",
-      "duration_ms": 707,
+      "status": "empty",
+      "count": 0,
+      "has_dates": false,
+      "latest_date": null,
+      "duration_ms": 630,
       "error": null
     },
     {
@@ -43,8 +43,8 @@
       "status": "ok",
       "count": 10,
       "has_dates": true,
-      "latest_date": "2026-11-18",
-      "duration_ms": 559,
+      "latest_date": "2026-11-30",
+      "duration_ms": 1128,
       "error": null
     },
     {
@@ -52,8 +52,8 @@
       "status": "ok",
       "count": 10,
       "has_dates": true,
-      "latest_date": "2026-11-21",
-      "duration_ms": 737,
+      "latest_date": "2026-11-30",
+      "duration_ms": 701,
       "error": null
     },
     {
@@ -61,8 +61,8 @@
       "status": "ok",
       "count": 6,
       "has_dates": true,
-      "latest_date": "2026-11-20",
-      "duration_ms": 2479,
+      "latest_date": "2026-11-30",
+      "duration_ms": 5813,
       "error": null
     },
     {
@@ -70,17 +70,17 @@
       "status": "ok",
       "count": 20,
       "has_dates": true,
-      "latest_date": "2026-11-19",
-      "duration_ms": 1913,
+      "latest_date": "2026-11-25",
+      "duration_ms": 2749,
       "error": null
     },
     {
       "name": "cassidy",
-      "status": "ok",
-      "count": 12,
-      "has_dates": true,
-      "latest_date": "2026-11-13",
-      "duration_ms": 768,
+      "status": "empty",
+      "count": 0,
+      "has_dates": false,
+      "latest_date": null,
+      "duration_ms": 611,
       "error": null
     },
     {
@@ -89,16 +89,16 @@
       "count": 0,
       "has_dates": false,
       "latest_date": null,
-      "duration_ms": 141,
+      "duration_ms": 91,
       "error": null
     },
     {
       "name": "cotton",
-      "status": "no_dates",
-      "count": 20,
+      "status": "empty",
+      "count": 0,
       "has_dates": false,
       "latest_date": null,
-      "duration_ms": 823,
+      "duration_ms": 613,
       "error": null
     },
     {
@@ -107,7 +107,7 @@
       "count": 10,
       "has_dates": true,
       "latest_date": "2026-07-23",
-      "duration_ms": 1079,
+      "duration_ms": 1650,
       "error": null
     },
     {
@@ -116,7 +116,7 @@
       "count": 20,
       "has_dates": true,
       "latest_date": "2026-11-19",
-      "duration_ms": 789,
+      "duration_ms": 641,
       "error": null
     },
     {
@@ -125,7 +125,7 @@
       "count": 10,
       "has_dates": true,
       "latest_date": "2026-11-20",
-      "duration_ms": 2602,
+      "duration_ms": 4248,
       "error": null
     },
     {
@@ -134,7 +134,7 @@
       "count": 10,
       "has_dates": true,
       "latest_date": "2026-10-01",
-      "duration_ms": 683,
+      "duration_ms": 840,
       "error": null
     },
     {
@@ -143,7 +143,7 @@
       "count": 10,
       "has_dates": true,
       "latest_date": "2026-10-29",
-      "duration_ms": 1199,
+      "duration_ms": 1463,
       "error": null
     },
     {
@@ -151,8 +151,8 @@
       "status": "ok",
       "count": 6,
       "has_dates": true,
-      "latest_date": "2026-11-19",
-      "duration_ms": 660,
+      "latest_date": "2026-11-28",
+      "duration_ms": 692,
       "error": null
     },
     {
@@ -160,8 +160,8 @@
       "status": "ok",
       "count": 20,
       "has_dates": true,
-      "latest_date": "2026-11-20",
-      "duration_ms": 777,
+      "latest_date": "2026-11-25",
+      "duration_ms": 608,
       "error": null
     },
     {
@@ -170,7 +170,7 @@
       "count": 5,
       "has_dates": true,
       "latest_date": "2026-11-19",
-      "duration_ms": 755,
+      "duration_ms": 764,
       "error": null
     },
     {
@@ -178,17 +178,17 @@
       "status": "ok",
       "count": 10,
       "has_dates": true,
-      "latest_date": "2026-11-23",
-      "duration_ms": 1208,
+      "latest_date": "2026-11-25",
+      "duration_ms": 758,
       "error": null
     },
     {
       "name": "hirono",
-      "status": "ok",
-      "count": 20,
-      "has_dates": true,
-      "latest_date": "2026-11-20",
-      "duration_ms": 697,
+      "status": "empty",
+      "count": 0,
+      "has_dates": false,
+      "latest_date": null,
+      "duration_ms": 595,
       "error": null
     },
     {
@@ -197,7 +197,7 @@
       "count": 10,
       "has_dates": true,
       "latest_date": "2026-11-04",
-      "duration_ms": 782,
+      "duration_ms": 808,
       "error": null
     },
     {
@@ -206,7 +206,7 @@
       "count": 6,
       "has_dates": true,
       "latest_date": "2026-11-18",
-      "duration_ms": 578,
+      "duration_ms": 730,
       "error": null
     },
     {
@@ -215,7 +215,7 @@
       "count": 6,
       "has_dates": true,
       "latest_date": "2026-11-11",
-      "duration_ms": 728,
+      "duration_ms": 746,
       "error": null
     },
     {
@@ -224,7 +224,7 @@
       "count": 5,
       "has_dates": true,
       "latest_date": "2026-11-20",
-      "duration_ms": 738,
+      "duration_ms": 662,
       "error": null
     },
     {
@@ -233,7 +233,7 @@
       "count": 10,
       "has_dates": true,
       "latest_date": "2026-08-20",
-      "duration_ms": 1153,
+      "duration_ms": 699,
       "error": null
     },
     {
@@ -241,8 +241,8 @@
       "status": "ok",
       "count": 10,
       "has_dates": true,
-      "latest_date": "2026-11-19",
-      "duration_ms": 759,
+      "latest_date": "2026-11-25",
+      "duration_ms": 645,
       "error": null
     },
     {
@@ -250,8 +250,8 @@
       "status": "ok",
       "count": 5,
       "has_dates": true,
-      "latest_date": "2026-11-20",
-      "duration_ms": 718,
+      "latest_date": "2026-11-24",
+      "duration_ms": 692,
       "error": null
     },
     {
@@ -259,8 +259,8 @@
       "status": "ok",
       "count": 10,
       "has_dates": true,
-      "latest_date": "2026-11-18",
-      "duration_ms": 732,
+      "latest_date": "2026-11-24",
+      "duration_ms": 1242,
       "error": null
     },
     {
@@ -269,7 +269,7 @@
       "count": 10,
       "has_dates": true,
       "latest_date": "2026-11-19",
-      "duration_ms": 747,
+      "duration_ms": 837,
       "error": null
     },
     {
@@ -278,7 +278,7 @@
       "count": 10,
       "has_dates": false,
       "latest_date": null,
-      "duration_ms": 1024,
+      "duration_ms": 1476,
       "error": null
     },
     {
@@ -287,7 +287,7 @@
       "count": 10,
       "has_dates": true,
       "latest_date": "2026-10-08",
-      "duration_ms": 757,
+      "duration_ms": 833,
       "error": null
     },
     {
@@ -296,25 +296,25 @@
       "count": 10,
       "has_dates": true,
       "latest_date": "2026-11-20",
-      "duration_ms": 794,
+      "duration_ms": 661,
       "error": null
     },
     {
       "name": "schumer",
-      "status": "ok",
-      "count": 20,
-      "has_dates": true,
-      "latest_date": "2026-11-23",
-      "duration_ms": 1248,
+      "status": "empty",
+      "count": 0,
+      "has_dates": false,
+      "latest_date": null,
+      "duration_ms": 623,
       "error": null
     },
     {
       "name": "slotkin",
-      "status": "ok",
-      "count": 10,
-      "has_dates": true,
-      "latest_date": "2026-11-21",
-      "duration_ms": 1671,
+      "status": "empty",
+      "count": 0,
+      "has_dates": false,
+      "latest_date": null,
+      "duration_ms": 630,
       "error": null
     },
     {
@@ -323,7 +323,7 @@
       "count": 20,
       "has_dates": true,
       "latest_date": "2026-11-13",
-      "duration_ms": 1088,
+      "duration_ms": 677,
       "error": null
     },
     {
@@ -332,7 +332,7 @@
       "count": 20,
       "has_dates": true,
       "latest_date": "2026-10-29",
-      "duration_ms": 675,
+      "duration_ms": 808,
       "error": null
     },
     {
@@ -341,7 +341,7 @@
       "count": 12,
       "has_dates": true,
       "latest_date": "2026-11-20",
-      "duration_ms": 646,
+      "duration_ms": 656,
       "error": null
     },
     {
@@ -350,7 +350,7 @@
       "count": 10,
       "has_dates": true,
       "latest_date": "2026-10-16",
-      "duration_ms": 566,
+      "duration_ms": 647,
       "error": null
     },
     {
@@ -358,8 +358,8 @@
       "status": "ok",
       "count": 20,
       "has_dates": true,
-      "latest_date": "2026-11-20",
-      "duration_ms": 654,
+      "latest_date": "2026-11-28",
+      "duration_ms": 694,
       "error": null
     },
     {
@@ -368,7 +368,7 @@
       "count": 20,
       "has_dates": true,
       "latest_date": "2026-11-19",
-      "duration_ms": 546,
+      "duration_ms": 802,
       "error": null
     },
     {
@@ -377,7 +377,7 @@
       "count": 10,
       "has_dates": true,
       "latest_date": "2026-11-18",
-      "duration_ms": 2261,
+      "duration_ms": 655,
       "error": null
     },
     {
@@ -385,8 +385,8 @@
       "status": "ok",
       "count": 12,
       "has_dates": true,
-      "latest_date": "2026-11-20",
-      "duration_ms": 1952,
+      "latest_date": "2026-11-24",
+      "duration_ms": 744,
       "error": null
     },
     {
@@ -395,7 +395,7 @@
       "count": 10,
       "has_dates": true,
       "latest_date": "2026-11-20",
-      "duration_ms": 619,
+      "duration_ms": 830,
       "error": null
     },
     {
@@ -404,7 +404,7 @@
       "count": 6,
       "has_dates": true,
       "latest_date": "2026-11-23",
-      "duration_ms": 2648,
+      "duration_ms": 3448,
       "error": null
     },
     {
@@ -413,7 +413,7 @@
       "count": 10,
       "has_dates": true,
       "latest_date": "2026-11-19",
-      "duration_ms": 780,
+      "duration_ms": 674,
       "error": null
     },
     {
@@ -421,8 +421,8 @@
       "status": "ok",
       "count": 20,
       "has_dates": true,
-      "latest_date": "2026-11-18",
-      "duration_ms": 739,
+      "latest_date": "2026-11-25",
+      "duration_ms": 720,
       "error": null
     }
   ]

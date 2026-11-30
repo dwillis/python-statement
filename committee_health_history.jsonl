@@ -1,1 +1,2 @@
 {"timestamp": "2026-11-23T21:00:33.945537", "mode": "full", "collection": "committees", "total": 84, "ok": 84, "empty": 0, "no_dates": 0, "errors": 0, "failures": []}
+{"timestamp": "2026-11-30T22:11:26.773143", "mode": "full", "collection": "committees", "total": 84, "ok": 80, "empty": 4, "no_dates": 0, "errors": 0, "failures": ["ssfi_majority", "ssfi_minority", "ssra_majority", "ssra_minority"]}
