@@ -2371,7 +2371,7 @@
     "state": "LA",
     "district": null,
     "party": "Republican",
-    "url": "https://www.kennedy.senate.gov/public",
+    "url": "https://www.kennedy.senate.gov",
     "type": "sen",
     "scraper_method": "johnkennedy"
   },
@@ -2814,17 +2814,6 @@
     "url": "https://balderson.house.gov",
     "type": "rep",
     "scraper_method": "balderson"
-  },
-  {
-    "bioguide": "H001082",
-    "official_full": "Kevin Hern",
-    "gender": "M",
-    "state": "OK",
-    "district": 1,
-    "party": "Republican",
-    "url": "https://hern.house.gov",
-    "type": "rep",
-    "scraper_method": "hern"
   },
   {
     "bioguide": "M001206",
@@ -5044,7 +5033,7 @@
     "state": "MD",
     "district": null,
     "party": "Democrat",
-    "url": "https://www.alsobrooks.senate.gov",
+    "url": "https://alsobrooks.senate.gov",
     "type": "sen",
     "scraper_method": "alsobrooks"
   },
@@ -5077,7 +5066,7 @@
     "state": "PA",
     "district": null,
     "party": "Republican",
-    "url": "https://www.mccormick.senate.gov",
+    "url": "https://mccormick.senate.gov",
     "type": "sen",
     "scraper_method": "davemccormick"
   },
@@ -5850,17 +5839,6 @@
     "url": "https://menefee.house.gov",
     "type": "rep",
     "scraper_method": "menefee"
-  },
-  {
-    "bioguide": "A000383",
-    "official_full": "Alan Armstrong",
-    "gender": "M",
-    "state": "OK",
-    "district": null,
-    "party": "Republican",
-    "url": "https://www.armstrong.senate.gov",
-    "type": "sen",
-    "scraper_method": "armstrong"
   },
   {
     "bioguide": "F000485",

@@ -1,5 +1,16 @@
 [
   {
+    "bioguide": "H001082",
+    "official_full": "Kevin Hern",
+    "gender": "M",
+    "state": "OK",
+    "district": null,
+    "party": "Republican",
+    "url": "https://www.hern.senate.gov",
+    "type": "sen",
+    "scraper_method": null
+  },
+  {
     "bioguide": "B001328",
     "official_full": "Everton Blair Jr.",
     "gender": "M",
@@ -18,6 +29,17 @@
     "district": 14,
     "party": "Democrat",
     "url": "https://wahab.house.gov/",
+    "type": "rep",
+    "scraper_method": null
+  },
+  {
+    "bioguide": "T000493",
+    "official_full": "Kevin Hern",
+    "gender": "M",
+    "state": "OK",
+    "district": 1,
+    "party": "Republican",
+    "url": "",
     "type": "rep",
     "scraper_method": null
   }
