@@ -2816,6 +2816,17 @@
     "scraper_method": "balderson"
   },
   {
+    "bioguide": "H001082",
+    "official_full": "Kevin Hern",
+    "gender": "M",
+    "state": "OK",
+    "district": null,
+    "party": "Republican",
+    "url": "https://www.hern.senate.gov",
+    "type": "sen",
+    "scraper_method": "hern"
+  },
+  {
     "bioguide": "M001206",
     "official_full": "Joseph D. Morelle",
     "gender": "M",

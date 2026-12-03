@@ -373,7 +373,6 @@ SCRAPER_CONFIG = {
     'welch': {'method': 'generic', 'url_base': 'https://www.welch.senate.gov/category/press-releases/', 'container': 'article', 'title_sel': 'h2', 'link_sel': 'a', 'date_sel': '.postDate span', 'date_fmt': ['%b %d, %Y'], 'pagination': 'page/{page}/'},
 
     # Jet listing / Elementor pattern - converted to generic
-    'armstrong': {'method': 'generic', 'url_base': 'https://www.armstrong.senate.gov/news/media-center/', 'container': 'article.elementor-post', 'title_sel': 'h3.elementor-post__title a', 'date_sel': 'span.elementor-post-date', 'date_fmt': ['%B %d, %Y'], 'pagination': 'page/{page}/'},
     'britt': {'method': 'generic', 'url_base': 'https://www.britt.senate.gov/media/press-releases/', 'container': '.jet-listing-grid__item', 'title_sel': 'h3 a', 'date_sel': 'h3.elementor-heading-title', 'date_fmt': ['%m.%d.%Y', '%m/%d/%Y'], 'pagination': '?jsf=jet-engine:press-list&pagenum={page}'},
     'fetterman': {'method': 'generic', 'url_base': 'https://www.fetterman.senate.gov/press-release/', 'container': 'article.elementor-post', 'title_sel': 'h3.elementor-post__title a', 'date_sel': 'span.elementor-post-date', 'date_fmt': ['%B %d, %Y'], 'pagination': 'page/{page}/'},
     'jayapal': {'method': 'generic', 'url_base': 'https://jayapal.house.gov/category/press-releases/', 'container': 'article.post-item', 'title_sel': 'h2 a', 'date_sel': 'time', 'date_fmt': ['%m.%d.%Y'], 'pagination': 'page/{page}/'},
@@ -568,7 +567,7 @@ SCRAPER_CONFIG = {
 
     # document_query_new pattern - House documentquery with h2 a title (converted to generic)
     'wassermanschultz': {'method': 'generic', 'url_base': 'https://wassermanschultz.house.gov/news/documentquery.aspx', 'container': 'article', 'title_sel': 'h2 a', 'date_sel': 'time', 'date_attr': 'datetime', 'date_fmt': ['%Y-%m-%d'], 'pagination': '?DocumentTypeID=27&Page={page}', 'url_prefix': '/news/'},
-    'hern': {'method': 'generic', 'url_base': 'https://hern.house.gov/news/documentquery.aspx', 'container': 'article', 'title_sel': 'h2 a', 'date_sel': 'time', 'date_attr': 'datetime', 'date_fmt': ['%Y-%m-%d'], 'pagination': '?DocumentTypeID=27&Page={page}', 'url_prefix': '/news/'},
+    'hern': {'method': 'generic', 'url_base': 'https://www.hern.senate.gov/', 'container': 'article.eael-grid-post', 'title_sel': 'h2 a', 'date_sel': 'time', 'date_attr': 'datetime', 'date_fmt': ['%B %d, %Y']},
     'fletcher': {'method': 'generic', 'url_base': 'https://fletcher.house.gov/news/documentquery.aspx', 'container': 'article', 'title_sel': 'h2 a', 'date_sel': 'time', 'date_attr': 'datetime', 'date_fmt': ['%Y-%m-%d'], 'pagination': '?DocumentTypeID=27&Page={page}', 'url_prefix': '/news/'},
 
     # elementor_post_date pattern - WordPress/Elementor with .elementor-post-date
