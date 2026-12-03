@@ -568,6 +568,7 @@ SCRAPER_CONFIG = {
     # document_query_new pattern - House documentquery with h2 a title (converted to generic)
     'wassermanschultz': {'method': 'generic', 'url_base': 'https://wassermanschultz.house.gov/news/documentquery.aspx', 'container': 'article', 'title_sel': 'h2 a', 'date_sel': 'time', 'date_attr': 'datetime', 'date_fmt': ['%Y-%m-%d'], 'pagination': '?DocumentTypeID=27&Page={page}', 'url_prefix': '/news/'},
     'hern': {'method': 'generic', 'url_base': 'https://www.hern.senate.gov/', 'container': 'article.eael-grid-post', 'title_sel': 'h2 a', 'date_sel': 'time', 'date_attr': 'datetime', 'date_fmt': ['%B %d, %Y']},
+    'tedford': {'method': 'generic', 'url_base': 'https://tedford.house.gov/media/press-releases', 'container': '.house-node--evo-press-release', 'title_sel': 'h2.evo-news-card__title a', 'date_sel': 'time.evo-news-card__date-stamp', 'date_attr': 'datetime', 'date_fmt': ['%Y-%m-%d'], 'pagination': '?page={page}', 'page_offset': -1},
     'fletcher': {'method': 'generic', 'url_base': 'https://fletcher.house.gov/news/documentquery.aspx', 'container': 'article', 'title_sel': 'h2 a', 'date_sel': 'time', 'date_attr': 'datetime', 'date_fmt': ['%Y-%m-%d'], 'pagination': '?DocumentTypeID=27&Page={page}', 'url_prefix': '/news/'},
 
     # elementor_post_date pattern - WordPress/Elementor with .elementor-post-date
