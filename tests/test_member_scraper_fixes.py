@@ -112,6 +112,19 @@ class TestFixedMemberScrapers(unittest.TestCase):
         results, _ = run('comer', 1, fixture_soup('comer'))
         self.assertEqual(sorted(results[0]), ['date', 'domain', 'source', 'title', 'url'])
 
+    def test_direct_cornyn_call_uses_the_config(self):
+        # The old hand-written cornyn() was removed; Scraper.cornyn() is now the generated wrapper, same as run_scraper.
+        requested = []
+
+        def fake_open_html(url):
+            requested.append(url)
+            return fixture_soup('cornyn')
+
+        with patch.object(Scraper, 'open_html', side_effect=fake_open_html):
+            direct = Scraper.cornyn(page=1)
+        self.assertEqual(requested, [EXPECTED['cornyn']['first_url_requested']])
+        self.assertEqual([r['url'] for r in direct], [i['url'] for i in EXPECTED['cornyn']['items']])
+
 
 class TestNewscontentSelector(unittest.TestCase):
     """senate_drupal_newscontent reads '#newscontent h2' (older sites) and '#newscontent h3.title' (morrison)."""
