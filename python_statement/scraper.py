@@ -643,7 +643,7 @@ class Scraper:
             if not doc:
                 continue
                 
-            h2_elements = doc.select('#newscontent h2')
+            h2_elements = doc.select('#newscontent h2, #newscontent h3.title')
             for row in h2_elements:
                 link = row.select_one('a')
                 if not link:
