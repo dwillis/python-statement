@@ -129,7 +129,7 @@ class Scraper:
             else:
                 return method([domain])
         else:
-            # Methods with no urls/domains param (e.g., cornyn, joyce)
+            # Methods with no urls/domains param (e.g., joyce)
             if 'page' in sig.parameters:
                 return method(page=page)
             else:
@@ -643,7 +643,7 @@ class Scraper:
             if not doc:
                 continue
                 
-            h2_elements = doc.select('#newscontent h2')
+            h2_elements = doc.select('#newscontent h2, #newscontent h3.title')
             for row in h2_elements:
                 link = row.select_one('a')
                 if not link:
@@ -1433,46 +1433,6 @@ class Scraper:
     
     
     
-    
-    @classmethod
-    def cornyn(cls, page=1, posts_per_page=15):
-        """Scrape Senator Cornyn's press releases."""
-        results = []
-        ajax_url = f"https://www.cornyn.senate.gov/wp-admin/admin-ajax.php?action=jet_smart_filters&provider=jet-engine%2Fdefault&defaults[post_status]=publish&defaults[found_posts]=1261&defaults[maximum_pages]=85&defaults[post_type]=news&defaults[orderby]=&defaults[order]=DESC&defaults[paged]=0&defaults[posts_per_page]={posts_per_page}&settings[lisitng_id]=16387&settings[columns]=1&settings[columns_tablet]=&settings[columns_mobile]=&settings[column_min_width]=240&settings[column_min_width_tablet]=&settings[column_min_width_mobile]=&settings[inline_columns_css]=false&settings[post_status][]=publish&settings[use_random_posts_num]=&settings[posts_num]=20&settings[max_posts_num]=9&settings[not_found_message]=No+data+was+found&settings[is_masonry]=&settings[equal_columns_height]=&settings[use_load_more]=&settings[load_more_id]=&settings[load_more_type]=click&settings[load_more_offset][unit]=px&settings[load_more_offset][size]=0&settings[loader_text]=&settings[loader_spinner]=&settings[use_custom_post_types]=yes&settings[custom_post_types][]=news&settings[hide_widget_if]=&settings[carousel_enabled]=&settings[slides_to_scroll]=1&settings[arrows]=true&settings[arrow_icon]=fa+fa-angle-left&settings[dots]=&settings[autoplay]=true&settings[pause_on_hover]=true&settings[autoplay_speed]=5000&settings[infinite]=true&settings[center_mode]=&settings[effect]=slide&settings[speed]=500&settings[inject_alternative_items]=&settings[scroll_slider_enabled]=&settings[scroll_slider_on][]=desktop&settings[scroll_slider_on][]=tablet&settings[scroll_slider_on][]=mobile&settings[custom_query]=&settings[custom_query_id]=&settings[_element_id]=&props[found_posts]=1261&props[max_num_pages]=85&props[page]=0&paged={page}"
-        
-        try:
-            response = requests.get(ajax_url)
-            json_data = response.json()
-            content_html = json_data.get('content', '')
-            
-            if not content_html:
-                return []
-                
-            content_soup = BeautifulSoup(content_html, 'html.parser')
-            widgets = content_soup.select(".elementor-widget-wrap")
-            
-            for row in widgets:
-                link = row.select_one("h2 a")
-                date_span = row.select_one("span.elementor-heading-title")
-                
-                if not (link and date_span):
-                    continue
-                    
-                date = Utils.parse_date(date_span.text.strip(), ["%B %d, %Y"])
-
-                result = {
-                    'source': "https://www.cornyn.senate.gov/news/",
-                    'url': link.get('href'),
-                    'title': link.text.strip(),
-                    'date': date,
-                    'domain': "www.cornyn.senate.gov"
-                }
-                results.append(result)
-                
-        except Exception as e:
-            print(f"Error processing AJAX request: {e}")
-        
-        return results
     
     @classmethod
     def joyce(cls):
