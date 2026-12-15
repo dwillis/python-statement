@@ -2,3 +2,4 @@
 {"timestamp": "2026-11-30T22:11:26.773143", "mode": "full", "collection": "committees", "total": 84, "ok": 80, "empty": 4, "no_dates": 0, "errors": 0, "failures": ["ssfi_majority", "ssfi_minority", "ssra_majority", "ssra_minority"]}
 {"timestamp": "2026-12-03T18:33:27.631998", "mode": "full", "collection": "committees", "total": 84, "ok": 83, "empty": 1, "no_dates": 0, "errors": 0, "failures": ["slet_full"]}
 {"timestamp": "2026-12-07T22:39:06.796779", "mode": "full", "collection": "committees", "total": 84, "ok": 80, "empty": 4, "no_dates": 0, "errors": 0, "failures": ["hsif_majority", "slet_full", "ssap_majority", "ssap_minority"]}
+{"timestamp": "2026-12-15T06:21:47.800173", "mode": "full", "collection": "committees", "total": 84, "ok": 78, "empty": 6, "no_dates": 0, "errors": 0, "failures": ["hsif_majority", "jsec_majority", "jsec_minority", "slet_full", "ssbk_majority", "ssbk_minority"]}
