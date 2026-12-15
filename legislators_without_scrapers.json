@@ -31,5 +31,16 @@
     "url": "",
     "type": "rep",
     "scraper_method": null
+  },
+  {
+    "bioguide": "B000944",
+    "official_full": "Sherrod Brown",
+    "gender": "M",
+    "state": "OH",
+    "district": null,
+    "party": "Democrat",
+    "url": "",
+    "type": "sen",
+    "scraper_method": null
   }
 ]
