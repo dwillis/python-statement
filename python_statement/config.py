@@ -4,6 +4,14 @@ Maps scraper_method name -> {method: generic_method_name, url_base: base_url}
 """
 
 SCRAPER_CONFIG = {
+
+    # Congressional leadership offices (not members' own sites), added 2026-12-19; selectors checked against the live pages that day.
+    'senate_democratic_leader': {'method': 'generic', 'url_base': 'https://www.democrats.senate.gov/newsroom/press-releases', 'container': 'li.PageList__item', 'title_sel': '.ArticleTitle', 'date_sel': 'p.Heading--time', 'date_fmt': ['%m.%d.%Y'], 'pagination': '?pagenum_rs={page}'},
+    'senate_republican_leader': {'method': 'generic', 'url_base': 'https://www.republicanleader.senate.gov/newsroom/press-releases/', 'container': 'a.news-item', 'title_sel': 'h3', 'date_sel': 'li[itemprop="datePublished"] time', 'date_sel_join': True, 'date_fmt': ['%b %d'], 'pagination': '?e-page-1687717={page}'},
+    # democraticleader.house.gov: ?page=N pages repeat and skip items (tied dates), so only the first page is read
+    'house_democratic_leader': {'method': 'generic', 'url_base': 'https://democraticleader.house.gov/media/press-releases', 'container': 'div.evo-media-object', 'title_sel': '.h3 a', 'date_sel': '.col-auto', 'date_fmt': ['%B %d, %Y'], 'pagination': ''},
+    'house_majority_leader': {'method': 'generic', 'url_base': 'https://www.majorityleader.gov/news/documentquery.aspx?DocumentTypeID=27', 'container': 'div.news-texthold', 'title_sel': 'h2.newsie-titler a', 'date_sel': 'time', 'date_attr': 'datetime', 'date_fmt': ['%Y-%m-%d'], 'pagination': '&Page={page}'},
+    'speaker': {'method': 'generic', 'url_base': 'https://www.speaker.gov/category/press-releases/', 'container': 'article.et_pb_post', 'title_sel': 'h3.entry-title a', 'date_sel': 'span.published', 'date_fmt': ['%b %d, %Y', '%B %d, %Y'], 'pagination': 'page/{page}/'},
     # table_recordlist_date pattern - Senate sites with table.recordListDate
     'moran': {'method': 'table_recordlist_date', 'url_base': 'https://www.moran.senate.gov/public/index.cfm/news-releases'},
     'boozman': {'method': 'table_recordlist_date', 'url_base': 'https://www.boozman.senate.gov/public/index.cfm/press-releases'},
