@@ -1,14 +1,14 @@
 {
-  "timestamp": "2026-12-15T06:21:47.800173",
+  "timestamp": "2026-12-21T18:45:42.122408",
   "mode": "full",
   "collection": "committees",
   "summary": {
     "total": 84,
-    "ok": 78,
-    "empty": 6,
+    "ok": 75,
+    "empty": 9,
     "no_dates": 0,
     "errors": 0,
-    "success_rate": 92.9
+    "success_rate": 89.3
   },
   "results": [
     {
@@ -16,8 +16,8 @@
       "status": "ok",
       "count": 12,
       "has_dates": true,
-      "latest_date": "2026-12-10",
-      "duration_ms": 1068,
+      "latest_date": "2026-12-17",
+      "duration_ms": 1008,
       "error": null
     },
     {
@@ -25,8 +25,8 @@
       "status": "ok",
       "count": 10,
       "has_dates": true,
-      "latest_date": "2026-11-30",
-      "duration_ms": 873,
+      "latest_date": "2026-12-16",
+      "duration_ms": 1189,
       "error": null
     },
     {
@@ -34,8 +34,8 @@
       "status": "ok",
       "count": 10,
       "has_dates": true,
-      "latest_date": "2026-12-11",
-      "duration_ms": 880,
+      "latest_date": "2026-12-18",
+      "duration_ms": 1233,
       "error": null
     },
     {
@@ -43,8 +43,8 @@
       "status": "ok",
       "count": 10,
       "has_dates": true,
-      "latest_date": "2026-12-11",
-      "duration_ms": 928,
+      "latest_date": "2026-12-18",
+      "duration_ms": 1451,
       "error": null
     },
     {
@@ -53,7 +53,7 @@
       "count": 10,
       "has_dates": true,
       "latest_date": "2026-12-09",
-      "duration_ms": 852,
+      "duration_ms": 1245,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "count": 10,
       "has_dates": true,
       "latest_date": "2026-12-08",
-      "duration_ms": 812,
+      "duration_ms": 1298,
       "error": null
     },
     {
@@ -70,8 +70,8 @@
       "status": "ok",
       "count": 15,
       "has_dates": true,
-      "latest_date": "2026-12-08",
-      "duration_ms": 901,
+      "latest_date": "2026-12-16",
+      "duration_ms": 1157,
       "error": null
     },
     {
@@ -79,8 +79,8 @@
       "status": "ok",
       "count": 24,
       "has_dates": true,
-      "latest_date": "2026-12-08",
-      "duration_ms": 643,
+      "latest_date": "2026-12-16",
+      "duration_ms": 1059,
       "error": null
     },
     {
@@ -88,8 +88,8 @@
       "status": "ok",
       "count": 10,
       "has_dates": true,
-      "latest_date": "2026-12-10",
-      "duration_ms": 922,
+      "latest_date": "2026-12-18",
+      "duration_ms": 930,
       "error": null
     },
     {
@@ -97,8 +97,8 @@
       "status": "ok",
       "count": 25,
       "has_dates": true,
-      "latest_date": "2026-12-11",
-      "duration_ms": 1080,
+      "latest_date": "2026-12-17",
+      "duration_ms": 1483,
       "error": null
     },
     {
@@ -107,7 +107,7 @@
       "count": 20,
       "has_dates": true,
       "latest_date": "2026-12-09",
-      "duration_ms": 1078,
+      "duration_ms": 1142,
       "error": null
     },
     {
@@ -116,16 +116,16 @@
       "count": 10,
       "has_dates": true,
       "latest_date": "2026-12-10",
-      "duration_ms": 1095,
+      "duration_ms": 1133,
       "error": null
     },
     {
       "name": "hsed_majority",
-      "status": "ok",
-      "count": 10,
-      "has_dates": true,
-      "latest_date": "2026-12-14",
-      "duration_ms": 963,
+      "status": "empty",
+      "count": 0,
+      "has_dates": false,
+      "latest_date": null,
+      "duration_ms": 846,
       "error": null
     },
     {
@@ -133,8 +133,8 @@
       "status": "ok",
       "count": 20,
       "has_dates": true,
-      "latest_date": "2026-12-11",
-      "duration_ms": 933,
+      "latest_date": "2026-12-16",
+      "duration_ms": 1168,
       "error": null
     },
     {
@@ -142,8 +142,8 @@
       "status": "ok",
       "count": 10,
       "has_dates": true,
-      "latest_date": "2026-12-10",
-      "duration_ms": 814,
+      "latest_date": "2026-12-20",
+      "duration_ms": 651,
       "error": null
     },
     {
@@ -151,8 +151,8 @@
       "status": "ok",
       "count": 10,
       "has_dates": true,
-      "latest_date": "2026-12-10",
-      "duration_ms": 1865,
+      "latest_date": "2026-12-21",
+      "duration_ms": 1879,
       "error": null
     },
     {
@@ -160,8 +160,8 @@
       "status": "ok",
       "count": 10,
       "has_dates": true,
-      "latest_date": "2026-12-09",
-      "duration_ms": 1151,
+      "latest_date": "2026-12-16",
+      "duration_ms": 1168,
       "error": null
     },
     {
@@ -169,8 +169,8 @@
       "status": "ok",
       "count": 20,
       "has_dates": true,
-      "latest_date": "2026-12-13",
-      "duration_ms": 1633,
+      "latest_date": "2026-12-17",
+      "duration_ms": 1685,
       "error": null
     },
     {
@@ -178,8 +178,8 @@
       "status": "ok",
       "count": 10,
       "has_dates": true,
-      "latest_date": "2026-12-14",
-      "duration_ms": 1180,
+      "latest_date": "2026-12-17",
+      "duration_ms": 1429,
       "error": null
     },
     {
@@ -188,7 +188,7 @@
       "count": 10,
       "has_dates": true,
       "latest_date": "2026-12-10",
-      "duration_ms": 851,
+      "duration_ms": 1858,
       "error": null
     },
     {
@@ -196,8 +196,8 @@
       "status": "ok",
       "count": 20,
       "has_dates": true,
-      "latest_date": "2026-12-10",
-      "duration_ms": 841,
+      "latest_date": "2026-12-21",
+      "duration_ms": 710,
       "error": null
     },
     {
@@ -205,8 +205,8 @@
       "status": "ok",
       "count": 20,
       "has_dates": true,
-      "latest_date": "2026-12-09",
-      "duration_ms": 1164,
+      "latest_date": "2026-12-17",
+      "duration_ms": 1500,
       "error": null
     },
     {
@@ -215,7 +215,7 @@
       "count": 0,
       "has_dates": false,
       "latest_date": null,
-      "duration_ms": 660,
+      "duration_ms": 885,
       "error": null
     },
     {
@@ -223,8 +223,8 @@
       "status": "ok",
       "count": 10,
       "has_dates": true,
-      "latest_date": "2026-12-14",
-      "duration_ms": 1159,
+      "latest_date": "2026-12-20",
+      "duration_ms": 1413,
       "error": null
     },
     {
@@ -232,8 +232,8 @@
       "status": "ok",
       "count": 10,
       "has_dates": true,
-      "latest_date": "2026-12-09",
-      "duration_ms": 844,
+      "latest_date": "2026-12-18",
+      "duration_ms": 1196,
       "error": null
     },
     {
@@ -241,8 +241,8 @@
       "status": "ok",
       "count": 20,
       "has_dates": true,
-      "latest_date": "2026-12-11",
-      "duration_ms": 1154,
+      "latest_date": "2026-12-17",
+      "duration_ms": 1224,
       "error": null
     },
     {
@@ -251,7 +251,7 @@
       "count": 10,
       "has_dates": true,
       "latest_date": "2026-11-02",
-      "duration_ms": 1053,
+      "duration_ms": 1098,
       "error": null
     },
     {
@@ -259,8 +259,8 @@
       "status": "ok",
       "count": 10,
       "has_dates": true,
-      "latest_date": "2026-12-11",
-      "duration_ms": 1131,
+      "latest_date": "2026-12-17",
+      "duration_ms": 1122,
       "error": null
     },
     {
@@ -268,8 +268,8 @@
       "status": "ok",
       "count": 10,
       "has_dates": true,
-      "latest_date": "2026-12-11",
-      "duration_ms": 827,
+      "latest_date": "2026-12-20",
+      "duration_ms": 952,
       "error": null
     },
     {
@@ -277,8 +277,8 @@
       "status": "ok",
       "count": 20,
       "has_dates": true,
-      "latest_date": "2026-12-12",
-      "duration_ms": 1232,
+      "latest_date": "2026-12-15",
+      "duration_ms": 1814,
       "error": null
     },
     {
@@ -287,7 +287,7 @@
       "count": 10,
       "has_dates": true,
       "latest_date": "2026-06-08",
-      "duration_ms": 1155,
+      "duration_ms": 1096,
       "error": null
     },
     {
@@ -296,7 +296,7 @@
       "count": 10,
       "has_dates": true,
       "latest_date": "2026-05-19",
-      "duration_ms": 1155,
+      "duration_ms": 1520,
       "error": null
     },
     {
@@ -305,7 +305,7 @@
       "count": 10,
       "has_dates": true,
       "latest_date": "2026-12-09",
-      "duration_ms": 824,
+      "duration_ms": 968,
       "error": null
     },
     {
@@ -314,7 +314,7 @@
       "count": 10,
       "has_dates": true,
       "latest_date": "2026-11-23",
-      "duration_ms": 849,
+      "duration_ms": 980,
       "error": null
     },
     {
@@ -322,8 +322,8 @@
       "status": "ok",
       "count": 10,
       "has_dates": true,
-      "latest_date": "2026-12-10",
-      "duration_ms": 809,
+      "latest_date": "2026-12-18",
+      "duration_ms": 1227,
       "error": null
     },
     {
@@ -331,8 +331,8 @@
       "status": "ok",
       "count": 10,
       "has_dates": true,
-      "latest_date": "2026-12-09",
-      "duration_ms": 8625,
+      "latest_date": "2026-12-17",
+      "duration_ms": 7751,
       "error": null
     },
     {
@@ -340,8 +340,8 @@
       "status": "ok",
       "count": 20,
       "has_dates": true,
-      "latest_date": "2026-12-09",
-      "duration_ms": 1217,
+      "latest_date": "2026-12-17",
+      "duration_ms": 1321,
       "error": null
     },
     {
@@ -349,8 +349,8 @@
       "status": "ok",
       "count": 10,
       "has_dates": true,
-      "latest_date": "2026-12-11",
-      "duration_ms": 829,
+      "latest_date": "2026-12-16",
+      "duration_ms": 1188,
       "error": null
     },
     {
@@ -358,8 +358,8 @@
       "status": "ok",
       "count": 20,
       "has_dates": true,
-      "latest_date": "2026-12-13",
-      "duration_ms": 1016,
+      "latest_date": "2026-12-16",
+      "duration_ms": 1412,
       "error": null
     },
     {
@@ -367,8 +367,8 @@
       "status": "ok",
       "count": 10,
       "has_dates": true,
-      "latest_date": "2026-12-14",
-      "duration_ms": 819,
+      "latest_date": "2026-12-16",
+      "duration_ms": 1162,
       "error": null
     },
     {
@@ -376,8 +376,8 @@
       "status": "ok",
       "count": 10,
       "has_dates": true,
-      "latest_date": "2026-12-14",
-      "duration_ms": 1064,
+      "latest_date": "2026-12-18",
+      "duration_ms": 1381,
       "error": null
     },
     {
@@ -385,8 +385,8 @@
       "status": "ok",
       "count": 19,
       "has_dates": true,
-      "latest_date": "2026-12-14",
-      "duration_ms": 931,
+      "latest_date": "2026-12-18",
+      "duration_ms": 1431,
       "error": null
     },
     {
@@ -394,8 +394,8 @@
       "status": "ok",
       "count": 10,
       "has_dates": true,
-      "latest_date": "2026-12-08",
-      "duration_ms": 796,
+      "latest_date": "2026-12-16",
+      "duration_ms": 1044,
       "error": null
     },
     {
@@ -404,7 +404,7 @@
       "count": 12,
       "has_dates": true,
       "latest_date": "2026-12-17",
-      "duration_ms": 870,
+      "duration_ms": 1678,
       "error": null
     },
     {
@@ -413,7 +413,7 @@
       "count": 0,
       "has_dates": false,
       "latest_date": null,
-      "duration_ms": 1517,
+      "duration_ms": 1282,
       "error": null
     },
     {
@@ -422,7 +422,7 @@
       "count": 0,
       "has_dates": false,
       "latest_date": null,
-      "duration_ms": 1432,
+      "duration_ms": 1553,
       "error": null
     },
     {
@@ -431,7 +431,7 @@
       "count": 6,
       "has_dates": true,
       "latest_date": "2024-04-23",
-      "duration_ms": 777,
+      "duration_ms": 2940,
       "error": null
     },
     {
@@ -440,7 +440,7 @@
       "count": 0,
       "has_dates": false,
       "latest_date": null,
-      "duration_ms": 1769,
+      "duration_ms": 1859,
       "error": null
     },
     {
@@ -448,8 +448,8 @@
       "status": "ok",
       "count": 6,
       "has_dates": true,
-      "latest_date": "2026-12-04",
-      "duration_ms": 3660,
+      "latest_date": "2026-12-18",
+      "duration_ms": 3713,
       "error": null
     },
     {
@@ -457,8 +457,8 @@
       "status": "ok",
       "count": 6,
       "has_dates": true,
-      "latest_date": "2026-12-03",
-      "duration_ms": 2610,
+      "latest_date": "2026-12-18",
+      "duration_ms": 2020,
       "error": null
     },
     {
@@ -467,7 +467,7 @@
       "count": 20,
       "has_dates": true,
       "latest_date": "2026-12-03",
-      "duration_ms": 2014,
+      "duration_ms": 935,
       "error": null
     },
     {
@@ -475,8 +475,8 @@
       "status": "ok",
       "count": 20,
       "has_dates": true,
-      "latest_date": "2026-12-10",
-      "duration_ms": 1008,
+      "latest_date": "2026-12-21",
+      "duration_ms": 1554,
       "error": null
     },
     {
@@ -485,7 +485,7 @@
       "count": 20,
       "has_dates": true,
       "latest_date": "2026-09-22",
-      "duration_ms": 1010,
+      "duration_ms": 1149,
       "error": null
     },
     {
@@ -493,8 +493,8 @@
       "status": "ok",
       "count": 20,
       "has_dates": true,
-      "latest_date": "2026-12-14",
-      "duration_ms": 1277,
+      "latest_date": "2026-12-20",
+      "duration_ms": 1191,
       "error": null
     },
     {
@@ -502,26 +502,26 @@
       "status": "ok",
       "count": 20,
       "has_dates": true,
-      "latest_date": "2026-11-17",
-      "duration_ms": 1239,
+      "latest_date": "2026-12-18",
+      "duration_ms": 1120,
       "error": null
     },
     {
       "name": "ssap_majority",
-      "status": "ok",
-      "count": 20,
-      "has_dates": true,
-      "latest_date": "2026-12-11",
-      "duration_ms": 1391,
+      "status": "empty",
+      "count": 0,
+      "has_dates": false,
+      "latest_date": null,
+      "duration_ms": 1479,
       "error": null
     },
     {
       "name": "ssap_minority",
-      "status": "ok",
-      "count": 20,
-      "has_dates": true,
-      "latest_date": "2026-12-11",
-      "duration_ms": 1319,
+      "status": "empty",
+      "count": 0,
+      "has_dates": false,
+      "latest_date": null,
+      "duration_ms": 1751,
       "error": null
     },
     {
@@ -530,7 +530,7 @@
       "count": 20,
       "has_dates": true,
       "latest_date": "2026-12-08",
-      "duration_ms": 1017,
+      "duration_ms": 1092,
       "error": null
     },
     {
@@ -539,7 +539,7 @@
       "count": 0,
       "has_dates": false,
       "latest_date": null,
-      "duration_ms": 2167,
+      "duration_ms": 2305,
       "error": null
     },
     {
@@ -548,7 +548,7 @@
       "count": 0,
       "has_dates": false,
       "latest_date": null,
-      "duration_ms": 1887,
+      "duration_ms": 2662,
       "error": null
     },
     {
@@ -557,7 +557,7 @@
       "count": 30,
       "has_dates": true,
       "latest_date": "2026-12-14",
-      "duration_ms": 4310,
+      "duration_ms": 1962,
       "error": null
     },
     {
@@ -565,8 +565,8 @@
       "status": "ok",
       "count": 30,
       "has_dates": true,
-      "latest_date": "2026-11-13",
-      "duration_ms": 1688,
+      "latest_date": "2026-12-18",
+      "duration_ms": 1679,
       "error": null
     },
     {
@@ -574,8 +574,8 @@
       "status": "ok",
       "count": 10,
       "has_dates": true,
-      "latest_date": "2026-12-10",
-      "duration_ms": 1186,
+      "latest_date": "2026-12-20",
+      "duration_ms": 1196,
       "error": null
     },
     {
@@ -583,8 +583,8 @@
       "status": "ok",
       "count": 10,
       "has_dates": true,
-      "latest_date": "2026-12-11",
-      "duration_ms": 770,
+      "latest_date": "2026-12-20",
+      "duration_ms": 1317,
       "error": null
     },
     {
@@ -593,7 +593,7 @@
       "count": 25,
       "has_dates": true,
       "latest_date": "2026-12-03",
-      "duration_ms": 1214,
+      "duration_ms": 1278,
       "error": null
     },
     {
@@ -601,8 +601,8 @@
       "status": "ok",
       "count": 25,
       "has_dates": true,
-      "latest_date": "2026-12-09",
-      "duration_ms": 1450,
+      "latest_date": "2026-12-16",
+      "duration_ms": 1502,
       "error": null
     },
     {
@@ -610,8 +610,8 @@
       "status": "ok",
       "count": 10,
       "has_dates": true,
-      "latest_date": "2026-12-09",
-      "duration_ms": 1266,
+      "latest_date": "2026-12-21",
+      "duration_ms": 1354,
       "error": null
     },
     {
@@ -619,8 +619,8 @@
       "status": "ok",
       "count": 10,
       "has_dates": true,
-      "latest_date": "2026-12-10",
-      "duration_ms": 1199,
+      "latest_date": "2026-12-15",
+      "duration_ms": 1437,
       "error": null
     },
     {
@@ -628,8 +628,8 @@
       "status": "ok",
       "count": 20,
       "has_dates": true,
-      "latest_date": "2026-12-11",
-      "duration_ms": 1183,
+      "latest_date": "2026-12-20",
+      "duration_ms": 1239,
       "error": null
     },
     {
@@ -637,8 +637,8 @@
       "status": "ok",
       "count": 20,
       "has_dates": true,
-      "latest_date": "2026-12-11",
-      "duration_ms": 1222,
+      "latest_date": "2026-12-17",
+      "duration_ms": 1253,
       "error": null
     },
     {
@@ -646,8 +646,8 @@
       "status": "ok",
       "count": 20,
       "has_dates": true,
-      "latest_date": "2026-12-14",
-      "duration_ms": 1635,
+      "latest_date": "2026-12-21",
+      "duration_ms": 1510,
       "error": null
     },
     {
@@ -655,8 +655,8 @@
       "status": "ok",
       "count": 20,
       "has_dates": true,
-      "latest_date": "2026-12-08",
-      "duration_ms": 1279,
+      "latest_date": "2026-12-19",
+      "duration_ms": 1682,
       "error": null
     },
     {
@@ -664,8 +664,8 @@
       "status": "ok",
       "count": 10,
       "has_dates": true,
-      "latest_date": "2026-09-22",
-      "duration_ms": 13605,
+      "latest_date": "2026-12-16",
+      "duration_ms": 17585,
       "error": null
     },
     {
@@ -674,7 +674,7 @@
       "count": 10,
       "has_dates": true,
       "latest_date": "2026-11-23",
-      "duration_ms": 14338,
+      "duration_ms": 18556,
       "error": null
     },
     {
@@ -682,8 +682,8 @@
       "status": "ok",
       "count": 20,
       "has_dates": true,
-      "latest_date": "2026-12-11",
-      "duration_ms": 1442,
+      "latest_date": "2026-12-20",
+      "duration_ms": 1813,
       "error": null
     },
     {
@@ -691,8 +691,8 @@
       "status": "ok",
       "count": 20,
       "has_dates": true,
-      "latest_date": "2026-11-23",
-      "duration_ms": 1385,
+      "latest_date": "2026-12-20",
+      "duration_ms": 1467,
       "error": null
     },
     {
@@ -700,8 +700,8 @@
       "status": "ok",
       "count": 20,
       "has_dates": true,
-      "latest_date": "2026-12-14",
-      "duration_ms": 1307,
+      "latest_date": "2026-12-21",
+      "duration_ms": 1711,
       "error": null
     },
     {
@@ -709,8 +709,8 @@
       "status": "ok",
       "count": 20,
       "has_dates": true,
-      "latest_date": "2026-12-14",
-      "duration_ms": 1356,
+      "latest_date": "2026-12-15",
+      "duration_ms": 1323,
       "error": null
     },
     {
@@ -719,7 +719,7 @@
       "count": 20,
       "has_dates": true,
       "latest_date": "2026-02-18",
-      "duration_ms": 1105,
+      "duration_ms": 1415,
       "error": null
     },
     {
@@ -728,7 +728,7 @@
       "count": 20,
       "has_dates": true,
       "latest_date": "2024-10-22",
-      "duration_ms": 822,
+      "duration_ms": 1213,
       "error": null
     },
     {
@@ -737,7 +737,7 @@
       "count": 25,
       "has_dates": true,
       "latest_date": "2026-11-30",
-      "duration_ms": 789,
+      "duration_ms": 1856,
       "error": null
     },
     {
@@ -745,8 +745,8 @@
       "status": "ok",
       "count": 25,
       "has_dates": true,
-      "latest_date": "2026-12-04",
-      "duration_ms": 609,
+      "latest_date": "2026-12-16",
+      "duration_ms": 1076,
       "error": null
     },
     {
@@ -754,8 +754,8 @@
       "status": "ok",
       "count": 10,
       "has_dates": true,
-      "latest_date": "2026-12-11",
-      "duration_ms": 923,
+      "latest_date": "2026-12-16",
+      "duration_ms": 1590,
       "error": null
     },
     {
@@ -763,8 +763,8 @@
       "status": "ok",
       "count": 10,
       "has_dates": true,
-      "latest_date": "2026-12-14",
-      "duration_ms": 935,
+      "latest_date": "2026-12-17",
+      "duration_ms": 1390,
       "error": null
     }
   ]
