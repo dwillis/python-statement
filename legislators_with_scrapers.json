@@ -2750,17 +2750,6 @@
     "scraper_method": "norman"
   },
   {
-    "bioguide": "G000585",
-    "official_full": "Jimmy Gomez",
-    "gender": "M",
-    "state": "CA",
-    "district": 34,
-    "party": "Democrat",
-    "url": "https://gomez.house.gov",
-    "type": "rep",
-    "scraper_method": "gomez"
-  },
-  {
     "bioguide": "C001114",
     "official_full": "John R. Curtis",
     "gender": "M",
@@ -3584,17 +3573,6 @@
     "url": "https://sarajacobs.house.gov",
     "type": "rep",
     "scraper_method": "sarajacobs"
-  },
-  {
-    "bioguide": "B000825",
-    "official_full": "Lauren Boebert",
-    "gender": "F",
-    "state": "CO",
-    "district": 4,
-    "party": "Republican",
-    "url": "https://boebert.house.gov",
-    "type": "rep",
-    "scraper_method": "boebert"
   },
   {
     "bioguide": "C001039",
