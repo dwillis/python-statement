@@ -57,3 +57,4 @@
 {"timestamp": "2026-12-07T22:38:19.229977", "mode": "quick", "collection": "members", "total": 46, "ok": 39, "empty": 5, "no_dates": 2, "errors": 0, "failures": ["cornyn", "gottheimer", "joyce", "lucas", "moran"]}
 {"timestamp": "2026-12-15T06:21:01.253902", "mode": "quick", "collection": "members", "total": 46, "ok": 39, "empty": 5, "no_dates": 2, "errors": 0, "failures": ["gottheimer", "joyce", "lucas", "moran", "wyden"]}
 {"timestamp": "2026-12-21T18:44:47.567247", "mode": "quick", "collection": "members", "total": 46, "ok": 39, "empty": 5, "no_dates": 2, "errors": 0, "failures": ["joyce", "lucas", "moran", "slotkin", "wyden"]}
+{"timestamp": "2026-12-28T19:53:19.470531", "mode": "quick", "collection": "members", "total": 46, "ok": 38, "empty": 7, "no_dates": 1, "errors": 0, "failures": ["gottheimer", "joyce", "lucas", "moran", "rickscott", "slotkin", "wyden"]}
